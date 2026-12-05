@@ -1,4 +1,17 @@
-![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
+<p align="center"><img src="https://raw.githubusercontent.com/bristol-silicon/.github/main/assets/social-briss-chip.svg" alt="briss-chip · Team OR" width="100%"></p>
+
+# briss-chip
+
+[![tests](../../actions/workflows/test.yaml/badge.svg)](../../actions/workflows/test.yaml) [![gds](../../actions/workflows/gds.yaml/badge.svg)](../../actions/workflows/gds.yaml) ![Team OR](https://img.shields.io/badge/team-OR-FFB454?style=flat-square) [![docs](https://img.shields.io/badge/docs-briss--docs-5CC8FF?style=flat-square)](https://bristol-silicon.github.io/briss-docs/)
+
+The whole **Bristol Silicon Society (BriSS)** chip: the [TinyQV](https://github.com/MichaelBell/tinyQV) RISC-V CPU plus our own peripherals, built for the Tiny Tapeout GF180 shuttle (TTGF27a, April 2027). Owned by **OR**, who bring each team's peripheral in from its `periph-*` repo.
+
+- 🗺️ How the chip fits together: [system-spec.md](https://github.com/bristol-silicon/briss-docs/blob/main/system-spec.md)
+- 🧩 The peripherals: [teams.md](https://github.com/bristol-silicon/briss-docs/blob/main/teams.md)
+
+---
+
+*The rest of this README is from the original TinyQV project.*
 
 # TinyQV - A Risc-V SoC for Tiny Tapeout
 
